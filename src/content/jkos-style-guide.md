@@ -2,6 +2,8 @@
 
 Compact visual reference for JKOS apps and internal tools.
 
+**Scope:** This document describes the **JK Booking Artist Guide** design language. Its Deep Green `#28463F` and Cream `#F3E9D2` are deliberate local choices, not a command to change JKOS Public's core tokens. For Staff OS, calendar card/status colors, reusable segmented switcher pills, and the difference between public and internal app worlds, see the [JKOS World design inventory](https://github.com/jazzkellerffm/jkos-public/blob/main/docs/jkos-world-design-system.md). Treat that cross-project file as a living reference, not an automatic migration instruction.
+
 ---
 
 ## Core principle
